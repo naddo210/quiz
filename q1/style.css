@@ -1,0 +1,224 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #d87f7f;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  #quiz-container {
+    max-width: 600px;
+    background-color: #f3e5e5;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    display: none;
+  }
+  #final-result h1{
+    font-size: 43px;
+    margin-bottom: 10px;
+    color: rgb(76, 20, 14);
+  }
+
+  h1, h2,h3, p {
+    margin: 0;
+    color: #333;
+  }
+
+  h1 {
+    font-size: 43px;
+    margin-bottom: 10px;
+  }
+
+  h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .options-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+  }
+
+  .option-box {
+    flex: 1;
+    padding: 10px;
+    margin: 5px;
+    border: 2px solid #007bff;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .option-box:hover {
+    background-color: #b1d8ea;
+    cursor: pointer;
+  }
+
+  .correct {
+    background-color: #c9f7be !important;
+    border-color: #4caf50 !important;
+  }
+
+  .incorrect {
+    background-color: #ffd6cc !important;
+    border-color: #ff7043 !important;
+  }
+
+  #final-result {
+    display: none;
+    animation: fadeIn 2s ease;
+  }
+  .main{
+    background-color: #ffd6cc;
+    width: 70%;
+    height: 70%;
+    border-radius: 15px;
+    padding: 15px;
+
+  }
+  .heading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .heading h1{
+    font-size: 4.2vw;
+    color: rgb(101, 36, 28);
+    margin-top: 10px;
+    
+  }
+  .heading h1 span{
+    color: #4caf50;
+  }
+  .letsplay{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .letsplay h2{
+    font-size: 60px;
+    margin-top: 10px;
+
+  }
+  .letsplay h2 span{
+    font-size: 40px;
+    background-color:  rgb(101, 36, 28);
+    color: #fff;
+     padding: 10px;
+     display: inline-block; /* Ensure the span is treated as a block for rotation */
+     transform: rotate(22deg);
+     position: relative;
+     margin-right: 3px;
+     
+
+  }
+  .info{
+    border: 2px solid red;
+    background: #eec5c5;
+    border-radius: 15px;
+    padding: 35px;
+    position: relative;
+  }
+  .info p{
+font-size: 23px;
+  }
+  .sml {
+    position: absolute;
+    bottom: 20px;
+    right: 10px;
+    color:#222121;
+    font-size: 15px;
+    padding: 5px;
+    text-decoration: underline;
+   
+  }
+  .bld{
+    position: absolute;
+    bottom: 5px;
+    right: 10px;
+    color:#222121;
+    font-size: 20px;
+    margin-top: 10px;
+    text-decoration: underline;
+    font-style: italic;
+
+  }
+  .btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+   
+
+  }
+  .btn button{
+    background-color:rgb(101, 36, 28) ;
+   
+    font-size: 20px;
+    padding: 15px 30px;
+    border-radius: 15px;
+    transition: all ease linear;
+    color: #fff;
+
+   
+
+  }
+  .btn button:hover{
+    background-color: #4caf50;
+   
+ 
+
+  }
+  
+  .btn{
+    color: #4caf50;
+  }
+
+
+
+  @media (max-width: 768px) {
+  
+    .options-container{
+      flex-direction: column;
+    }
+
+    h1{
+      font-size: 40px;
+    }
+    h2{
+      font-size: 19px;
+    }
+    .main{
+      width: 90%;
+      height: 90%;
+    }
+    .heading h1{
+      font-size: 26px;
+    }
+    .letsplay h2{
+      font-size: 35px;
+    }
+    .letsplay h2 span{
+      font-size: 30px;
+
+    }
+  }
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
